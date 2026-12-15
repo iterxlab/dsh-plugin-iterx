@@ -4,7 +4,7 @@
 
 > 试试「用 Iterx 搜索两款 ESP32 开发板，比较它们的接口，列出元件编号和可用针脚。先不要写文件。」
 
-[English](#english) · [Iterx CLI](https://github.com/iterxlab/iterx-cli) · [Releases](https://github.com/iterxlab/dsh-plugin-iterx/releases)
+[English](#english) · [Iterx CLI](https://github.com/iterxlab/iterx-cli) · [npm](https://www.npmjs.com/package/@iterx/dsh-plugin) · [Releases](https://github.com/iterxlab/dsh-plugin-iterx/releases)
 
 ## 安装
 
@@ -14,7 +14,7 @@
 ```sh
 npm install -g @iterx/cli@0.11.0
 iterx login
-dsh plugin --profile web add https://github.com/iterxlab/dsh-plugin-iterx/releases/download/v0.1.0/iterx-dsh-plugin-0.1.0.tgz
+dsh plugin --profile web add @iterx/dsh-plugin@0.1.0
 dsh web
 ```
 
