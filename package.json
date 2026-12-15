@@ -1,0 +1,16 @@
+{
+  "name": "@iterx/dsh-plugin",
+  "version": "0.1.0",
+  "description": "IterxAI for DeepSeek Harness · 硬件选型、接线、固件编译和仿真",
+  "license": "Apache-2.0",
+  "author": "iterxlab",
+  "homepage": "https://github.com/iterxlab/dsh-plugin-iterx#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/iterxlab/dsh-plugin-iterx.git" },
+  "bugs": { "url": "https://github.com/iterxlab/dsh-plugin-iterx/issues" },
+  "keywords": ["dsh-plugin", "deepseek-harness", "iterx", "hardware", "mcp", "arduino", "esp32"],
+  "engines": { "dsh": ">=0.3.0-rc.2 <0.4.0" },
+  "files": ["cordis.patch.yml"],
+  "publishConfig": { "access": "public" },
+  "scripts": { "test": "node --test plugin.test.mjs" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}
